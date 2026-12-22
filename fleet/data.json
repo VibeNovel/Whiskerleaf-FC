@@ -6,27 +6,27 @@
       "type": "SUBMERSIBLE",
       "rank": 1,
       "status": "EXPLORING",
-      "returnAt": "2026-11-25T00:00:40.4881735Z",
+      "returnAt": "2026-12-23T14:51:33.9771403Z",
       "selectedSectors": "O \u2192 J",
       "region": "\u6EBA\u6C92\u6D77",
       "favoriteRoute": "",
       "lastDurationMinutes": 1331,
       "mapHistory": "{\u0022\u6EBA\u6C92\u6D77\u0022:\u0022O,J|1331\u0022}",
-      "updatedAt": "2026-11-24T01:49:40.4928873Z"
+      "updatedAt": "2026-12-22T16:40:33.9911818Z"
     },
     {
       "id": "b64f9d94-95d3-43d9-92ba-030965a1f232",
       "name": "2\u865F \u6F5B\u6C34\u8247",
       "type": "SUBMERSIBLE",
       "rank": 1,
-      "status": "EXPLORING",
-      "returnAt": "2026-11-25T00:25:33.2866284Z",
+      "status": "IDLE",
+      "returnAt": null,
       "selectedSectors": "O \u2192 J",
       "region": "\u6EBA\u6C92\u6D77",
       "favoriteRoute": "",
       "lastDurationMinutes": 1356,
       "mapHistory": "{\u0022\u6EBA\u6C92\u6D77\u0022:\u0022O,J|1356\u0022}",
-      "updatedAt": "2026-11-24T01:49:33.3009044Z"
+      "updatedAt": "2026-12-22T16:39:56.888436Z"
     },
     {
       "id": "360896a9-824f-42b6-ae55-64fabf25183c",
@@ -114,6 +114,32 @@
     }
   ],
   "history": [
+    {
+      "id": "00000001797957596878_8de62db4-c2d9-4cd0-9057-f53f32822d64",
+      "rawId": "8de62db4-c2d9-4cd0-9057-f53f32822d64",
+      "fleetId": "b64f9d94-95d3-43d9-92ba-030965a1f232",
+      "fleetName": "2\u865F \u6F5B\u6C34\u8247",
+      "fleetType": "SUBMERSIBLE",
+      "route": "O \u2192 J",
+      "items": "\u4E0A\u7B49\u6C89\u8239\u9805\u934A x5",
+      "estimatedValue": 172500,
+      "itemBreakdown": "[{\u0022name\u0022:\u0022\\u4E0A\\u7B49\\u6C89\\u8239\\u9805\\u934A\u0022,\u0022quantity\u0022:5,\u0022unitPrice\u0022:34500,\u0022source\u0022:\u0022npc\u0022,\u0022recognized\u0022:true}]",
+      "createdAt": "2026-12-23T00:39:56\u002B08:00",
+      "recordedBy": "\u62AB\u72FC\u76AE\u7684\u7F8A"
+    },
+    {
+      "id": "00000001797957530282_2372c3e4-2ab5-4db3-8872-b52b14441e96",
+      "rawId": "2372c3e4-2ab5-4db3-8872-b52b14441e96",
+      "fleetId": "a4979482-b8ac-46fd-953c-70918839e906",
+      "fleetName": "1\u865F \u6F5B\u6C34\u8247",
+      "fleetType": "SUBMERSIBLE",
+      "route": "O \u2192 J",
+      "items": "\u4E0A\u7B49\u6C89\u8239\u8033\u98FE x4",
+      "estimatedValue": 120000,
+      "itemBreakdown": "[{\u0022name\u0022:\u0022\\u4E0A\\u7B49\\u6C89\\u8239\\u8033\\u98FE\u0022,\u0022quantity\u0022:4,\u0022unitPrice\u0022:30000,\u0022source\u0022:\u0022npc\u0022,\u0022recognized\u0022:true}]",
+      "createdAt": "2026-12-23T00:38:50\u002B08:00",
+      "recordedBy": "\u62AB\u72FC\u76AE\u7684\u7F8A"
+    },
     {
       "id": "00000001797957443834_7f2c9103-6330-47a0-b7aa-411f3151daa8",
       "rawId": "7f2c9103-6330-47a0-b7aa-411f3151daa8",
@@ -7369,5 +7395,5 @@
       "recordedBy": "\u6417\u86CB\u9EBB\u7CEC"
     }
   ],
-  "lastUpdated": "2026-12-22T16:37:50Z"
+  "lastUpdated": "2026-12-22T16:40:35Z"
 }
